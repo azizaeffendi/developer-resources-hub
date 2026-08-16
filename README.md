@@ -4,7 +4,7 @@
 
 **Koleksi terkurasi tools terbaik untuk developer, AI engineer & marketer — semua dalam satu tempat**
 
-[![Repos](https://img.shields.io/badge/Resources-34+-brightgreen?style=for-the-badge)](https://github.com/azizaeffendi?tab=repositories)
+[![Repos](https://img.shields.io/badge/Resources-35+-brightgreen?style=for-the-badge)](https://github.com/azizaeffendi?tab=repositories)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![Made in Indonesia](https://img.shields.io/badge/Made%20in-Indonesia-red?style=for-the-badge)](https://github.com/azizaeffendi)
 [![AI Powered](https://img.shields.io/badge/AI-Powered-412991?style=for-the-badge&logo=openai)](https://github.com/azizaeffendi)
@@ -18,7 +18,7 @@
 │                    RESOURCE HUB CATEGORIES                         │
 ├────────────────────────────────────────────────────────────────────┤
 │  🤖 AI & Claude Code Skills   (9 resources)                        │
-│  ⚡ AI Developer Tools        (7 resources)                        │
+│  ⚡ AI Developer Tools        (8 resources)                        │
 │  📱 Frontend & UI             (5 resources)                        │
 │  💎 Ruby on Rails Ecosystem   (10 resources)                       │
 │  🛠️ Developer Productivity    (3 resources)                        │
@@ -240,11 +240,30 @@ python chat.py
 
 ---
 
+### 17. 🧪 Agent QA
+**Repo**: [`vostride/agent-qa`](https://github.com/vostride/agent-qa)
+
+**⭐ 812 stars**
+
+**Apa ini?** Agen QA yang terus belajar untuk menulis dan menjalankan pengujian web/mobile dengan bahasa natural, memori pengujian persisten, selector self-healing, dan bukti kegagalan.
+
+**Cara Pakai:**
+```bash
+npm install -D agent-qa
+npx agent-qa init --platform web
+```
+
+**Use Case:** Simpan alur regresi, jalankan ulang setelah perubahan aplikasi, lalu triage hasil melalui CLI, dashboard, atau 33 MCP tools.
+
+**Lisensi:** FSL-1.1-ALv2 (source-available, bukan OSI open source; beralih ke Apache-2.0 dua tahun setelah rilis).
+
+---
+
 ## 📱 Frontend & UI Components
 
 > Library komponen dan tools untuk membangun UI yang indah
 
-### 17. 🗺️ MapCN — Beautiful Map Components
+### 18. 🗺️ MapCN — Beautiful Map Components
 **Repo**: [`azizaeffendi/mapcn`](https://github.com/azizaeffendi/mapcn) *(fork dari [AnmolSaini16](https://github.com/AnmolSaini16/mapcn))*
 
 **⭐ 9.6K+ stars**
@@ -259,7 +278,7 @@ npx create-mapcn@latest
 
 ---
 
-### 18. 📱 Capacitor — Cross-Platform Apps
+### 19. 📱 Capacitor — Cross-Platform Apps
 **Repo**: [`azizaeffendi/capacitor`](https://github.com/azizaeffendi/capacitor) *(fork dari [ionic-team](https://github.com/ionic-team/capacitor))*
 
 **⭐ 15.8K+ stars — By Ionic Team**
@@ -276,21 +295,21 @@ npx cap add android
 
 ---
 
-### 19. 🎨 Instruckt Laravel
+### 20. 🎨 Instruckt Laravel
 **Repo**: [`azizaeffendi/instruckt-laravel`](https://github.com/azizaeffendi/instruckt-laravel) *(fork dari [joshcirre](https://github.com/joshcirre/instruckt-laravel))*
 
 **Apa ini?** Visual feedback tool untuk agentic Laravel workflow. Berikan instruksi visual ke AI agent yang bekerja dengan Laravel project Anda.
 
 ---
 
-### 20. 🧩 Maquina Components
+### 21. 🧩 Maquina Components
 **Repo**: [`azizaeffendi/maquina_components`](https://github.com/azizaeffendi/maquina_components) *(fork dari [maquina-app](https://github.com/maquina-app/maquina_components))*
 
 **Apa ini?** Modern UI components untuk Ruby on Rails, powered by TailwindCSS dan Stimulus. Copy-paste components untuk Rails developers.
 
 ---
 
-### 21. 🎨 TailwindCSS Stimulus Components
+### 22. 🎨 TailwindCSS Stimulus Components
 **Repo**: [`azizaeffendi/tailwindcss-stimulus-components`](https://github.com/azizaeffendi/tailwindcss-stimulus-components) *(fork dari [excid3](https://github.com/excid3/tailwindcss-stimulus-components))*
 
 **Apa ini?** Set StimulusJS components untuk TailwindCSS apps. Mirip Bootstrap tapi untuk Tailwind + Stimulus.
@@ -301,7 +320,7 @@ npx cap add android
 
 > Tools terbaik untuk membangun aplikasi Ruby on Rails
 
-### 22. 💳 Pay — Payments for Rails
+### 23. 💳 Pay — Payments for Rails
 **Repo**: [`azizaeffendi/pay`](https://github.com/azizaeffendi/pay) *(fork dari [pay-rails](https://github.com/pay-rails/pay))*
 
 **⭐ 2.2K+ stars**
@@ -321,7 +340,7 @@ rails db:migrate
 
 ---
 
-### 23. 🗂️ Pagy — Best Pagination Gem
+### 24. 🗂️ Pagy — Best Pagination Gem
 **Repo**: [`azizaeffendi/pagy`](https://github.com/azizaeffendi/pagy) *(fork dari [ddnexus](https://github.com/ddnexus/pagy))*
 
 **⭐ 5K+ stars — 🏆 The Best Pagination Ruby Gem**
@@ -330,14 +349,14 @@ rails db:migrate
 
 ---
 
-### 24. 🏠 Madmin — Admin Interface for Rails
+### 25. 🏠 Madmin — Admin Interface for Rails
 **Repo**: [`azizaeffendi/madmin`](https://github.com/azizaeffendi/madmin) *(fork dari [excid3](https://github.com/excid3/madmin))*
 
 **Apa ini?** Robust Admin Interface untuk Ruby on Rails. Alternative yang lebih modern dari ActiveAdmin.
 
 ---
 
-### 25. 🚀 GoRails App Template
+### 26. 🚀 GoRails App Template
 **Repo**: [`azizaeffendi/gorails-app-template`](https://github.com/azizaeffendi/gorails-app-template) *(fork dari [excid3](https://github.com/excid3/gorails-app-template))*
 
 **Apa ini?** Template Rails application yang langsung siap dengan fitur-fitur penting — dari GoRails.com.
@@ -350,14 +369,14 @@ rails new myapp -d postgresql \
 
 ---
 
-### 26. ⚡ SpeedRail — Rails 8 Template
+### 27. ⚡ SpeedRail — Rails 8 Template
 **Repo**: [`azizaeffendi/speedrail`](https://github.com/azizaeffendi/speedrail) *(fork dari [ryanckulp](https://github.com/ryanckulp/speedrail))*
 
 **Apa ini?** Rails 8 app template dengan Devise auth, Stripe billing, Tailwind CSS, admin panel. Mulai SaaS dalam hitungan menit.
 
 ---
 
-### 27. 🤖 Ruby OpenAI
+### 28. 🤖 Ruby OpenAI
 **Repo**: [`azizaeffendi/ruby-openai`](https://github.com/azizaeffendi/ruby-openai) *(fork dari [alexrudall](https://github.com/alexrudall/ruby-openai))*
 
 **⭐ 3.2K+ stars — GPT-5 & Realtime WebRTC compatible**
@@ -376,14 +395,14 @@ response = client.chat(parameters: {
 
 ---
 
-### 28. 🦞 Hotwire Combobox
+### 29. 🦞 Hotwire Combobox
 **Repo**: [`azizaeffendi/hotwire_combobox`](https://github.com/azizaeffendi/hotwire_combobox) *(fork dari [josefarias](https://github.com/josefarias/hotwire_combobox))*
 
 **Apa ini?** Accessible autocomplete/combobox untuk Ruby on Rails — menggunakan Hotwire (Turbo + Stimulus).
 
 ---
 
-### 29. 📋 Fizzy — Kanban by Basecamp
+### 30. 📋 Fizzy — Kanban by Basecamp
 **Repo**: [`azizaeffendi/fizzy`](https://github.com/azizaeffendi/fizzy) *(fork dari [basecamp](https://github.com/basecamp/fizzy))*
 
 **⭐ 7.8K+ stars — By Basecamp (creators of Ruby on Rails)**
@@ -392,7 +411,7 @@ response = client.chat(parameters: {
 
 ---
 
-### 30. 🛒 Product Hunt Upvotes Tracker
+### 31. 🛒 Product Hunt Upvotes Tracker
 **Repo**: [`azizaeffendi/product_hunt_upvotes`](https://github.com/azizaeffendi/product_hunt_upvotes) *(fork dari [ryanckulp](https://github.com/ryanckulp/product_hunt_upvotes))*
 
 **Apa ini?** Download CSV upvotes dari Product Hunt — analisis siapa yang upvote produk Anda untuk outreach dan audience building.
@@ -403,7 +422,7 @@ response = client.chat(parameters: {
 
 > Tools yang meningkatkan produktivitas developer sehari-hari
 
-### 31. 📨 TextBelt — Free SMS API
+### 32. 📨 TextBelt — Free SMS API
 **Repo**: [`azizaeffendi/textbelt`](https://github.com/azizaeffendi/textbelt) *(fork dari [typpo](https://github.com/typpo/textbelt))*
 
 **⭐ 3.3K+ stars**
@@ -425,7 +444,7 @@ curl -X POST https://textbelt.com/text \
 
 ---
 
-### 32. 💬 SLK — Blazingly Fast Slack TUI
+### 33. 💬 SLK — Blazingly Fast Slack TUI
 **Repo**: [`azizaeffendi/slk`](https://github.com/azizaeffendi/slk) *(fork dari [gammons](https://github.com/gammons/slk))*
 
 **Apa ini?** Terminal UI (TUI) untuk Slack yang ditulis dengan Go. Akses Slack langsung dari terminal tanpa membuka browser/app berat.
@@ -438,7 +457,7 @@ slk
 
 ---
 
-### 33. ⌨️ Espanso — Cross-Platform Text Expander
+### 34. ⌨️ Espanso — Cross-Platform Text Expander
 **Repo**: [`azizaeffendi/espanso`](https://github.com/azizaeffendi/espanso) *(fork dari [espanso](https://github.com/espanso/espanso))*
 
 **⭐ 13.9K+ stars — Privacy-first, written in Rust**
@@ -469,7 +488,7 @@ matches:
 
 ## 📊 Business & Marketing Resources
 
-### 34. 🛍️ Awesome Black Friday Deals
+### 35. 🛍️ Awesome Black Friday Deals
 **Repo**: [`azizaeffendi/Awesome-Black-Friday-Cyber-Monday`](https://github.com/azizaeffendi/Awesome-Black-Friday-Cyber-Monday) *(fork dari [trungdq88](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday))*
 
 **⭐ 7.5K+ stars**
@@ -485,7 +504,7 @@ matches:
 | Kategori | Jumlah | Repos |
 |----------|--------|-------|
 | 🤖 AI & Claude Code Skills | 9 | marketingskills, cybersecurity-skills, design-plugin, qwoted-seo-backlinks-skill, codex-skill, writing-style-hack, compound-engineering-plugin, hermes-chief-of-staff, agent-skills |
-| ⚡ AI Developer Tools | 7 | open-interpreter, openclaw, claw-code, geo-aeo-tracker, nanochat, json-render, workflow-builder-template |
+| ⚡ AI Developer Tools | 8 | open-interpreter, openclaw, claw-code, geo-aeo-tracker, nanochat, json-render, workflow-builder-template, agent-qa |
 | 📱 Frontend & UI | 5 | mapcn, capacitor, instruckt-laravel, maquina_components, tailwindcss-stimulus-components |
 | 💎 Ruby on Rails | 10 | pay, pagy, madmin, gorails-app-template, speedrail, ruby-openai, hotwire_combobox, fizzy, product_hunt_upvotes, ruby-openai |
 | 🛠️ Productivity | 3 | textbelt, slk, espanso |
